@@ -1,0 +1,20 @@
+=== SESSION 1 ===
+[2026-04-21 20:09:47] [SYSTEM_BOOT] 12-Spot Grid Initialized. Spots 10-12 active for charging.
+[2026-04-21 20:10:18] [ENTRANCE] EV mayur assigned to Spot 10 [PLUGGED INTO CHARGER]
+[2026-04-21 20:10:29] [ENTRANCE] STANDARD daksh assigned to Spot 1
+[2026-04-21 20:10:38] [ENTRANCE] EV rahul assigned to Spot 2 [PARKED IN STANDARD BAY]
+[2026-04-21 20:11:16] [EXIT] Vehicle rahul departed from Spot 2
+[2026-04-21 20:11:57] [ENTRANCE] EV rahul assigned to Spot 11 [PLUGGED INTO CHARGER]
+
+
+
+
+=== SESSION 2 ===
+[2026-04-21 21:13:57] [SYSTEM_BOOT] 12-Spot Grid Initialized. Spots 10-12 active for charging.
+
+
+
+
+=== SESSION 3 ===
+[2026-04-21 21:14:47] [SYSTEM_BOOT] 12-Spot Grid Initialized. Spots 10-12 active for charging.
+[2026-04-21 21:14:50] [SYSTEM_SHUTDOWN] Sensors offline. Session securely closed.
